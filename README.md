@@ -71,6 +71,13 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.24** — 2026-11-29
+  - New: blur faces and phone screens. Add a blur box from the timeline, or press Find faces to blur every face in the clip automatically.
+  - Each blur can be switched on or off, and can be a soft blur, big pixels or a black box, oval or square, at the strength you like.
+  - Follow it: put a blur over a phone or anything that moves, press Follow and the blur stays on it as it moves. If it slips, drag it back and press Follow again.
+  - Faces further back in a crowd are grouped into one blur, so the timeline stays tidy.
+  - It all happens on your PC. Nothing is uploaded.
+
 **v1.0.23** — 2026-10-20
   - Fixed: in a combined video, transitions were eating into the photos, so a photo set to 3 seconds didn't stay on screen for 3 seconds and the video came out shorter than expected.
   - A photo's seconds are now how long it stays fully on screen, with the transitions added between photos: three 3-second photos with 1.5-second transitions make a 12-second video.
@@ -93,11 +100,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Choose the video's shape (wide, tall, square or portrait) and size. Clips keep their own crop, text, stickers, shapes and sound, and photos can be added from a folder or dropped straight in.
   - Clips now remember the video they came from. Opening or closing a video no longer clears your list, and you can export or change clips from different videos together.
   - Each clip saves next to its own video unless you pick a folder.
-
-**v1.0.19** — 2026-10-12
-  - Drag and drop: drag a video from a folder onto Clip Lab to open it. The window shows 'Drop to open' while you drag.
-  - Dropping a video while another one is open switches to it, and asks about the clips in your list, just like the folder button.
-  - Dropping something that isn't a video shows a short message instead of doing nothing.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
