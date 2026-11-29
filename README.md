@@ -71,6 +71,13 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.27** — 2026-11-29
+  - The time ruler now covers the whole video: click or drag anywhere on it to move through the video, and press + to zoom in for finer steps (the mouse wheel moves along it).
+  - Blur faces no longer leaves a blur behind on the spot where someone was after they have gone, or puts one there before they show up.
+  - You can now drag a blur while the video plays: hold it over what you want hidden and it stays the way you moved it, on the video and in the saved clip.
+  - A blur on a face can be dragged too if it sits a little off. It keeps that position as the face moves, and one button puts the blurs you moved back.
+  - The bar under the video is thicker and easier to grab.
+
 **v1.0.26** — 2026-11-29
   - Blur faces is now one simple switch next to Crop, Size and Sound: Off, Blur or Pixelate. Switch it on and every face is blurred, wherever you are in the video, with nothing to set up.
   - To keep one face clear (yours, for example), pause and click it on the video. Click again to blur it.
@@ -96,11 +103,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Fixed: in a combined video, transitions were eating into the photos, so a photo set to 3 seconds didn't stay on screen for 3 seconds and the video came out shorter than expected.
   - A photo's seconds are now how long it stays fully on screen, with the transitions added between photos: three 3-second photos with 1.5-second transitions make a 12-second video.
   - A short photo no longer shortens the transitions next to it. Video clips still blend into each other as before, and the total length shown in the combine window matches the video you get.
-
-**v1.0.22** — 2026-10-20
-  - Preview your transitions: every transition in the combine window has a Preview button that plays the end of one piece running into the start of the next, so you can see exactly how it will look.
-  - Picking a different transition shows its preview straight away. The preview follows the shape, fit and transition length you pick, and can play with or without sound.
-  - The shape list in the combine window now says what each shape is for, just like Crop: 9:16 (TikTok, Shorts), 16:9 (YouTube), 1:1 (Square), 4:5 (Instagram).
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
