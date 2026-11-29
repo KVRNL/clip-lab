@@ -71,6 +71,13 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.25** — 2026-11-29
+  - Fixed: Find faces and Follow now work on what is on screen. Before, they only looked through the first 10 seconds of the video unless Start and End had been set, so it seemed like nothing happened.
+  - Follow is rebuilt: it stays on a phone while its screen keeps changing, grows and shrinks with it, carries on when something passes in front, and stops at a change of scene instead of drifting.
+  - A blur that follows something stays on it when you change Start or End afterwards.
+  - Clearer messages: it says where it looked and what it found, and what to do when it loses what it was following.
+  - Find faces now also starts on PCs that were missing a Windows part it needs.
+
 **v1.0.24** — 2026-11-29
   - New: blur faces and phone screens. Add a blur box from the timeline, or press Find faces to blur every face in the clip automatically.
   - Each blur can be switched on or off, and can be a soft blur, big pixels or a black box, oval or square, at the strength you like.
@@ -93,13 +100,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Mix them freely with clips from your list, in any order, with a transition between each.
   - New 'Combine videos and photos into one' button on the start screen, so you can make one without opening a video first.
   - If the first video or photo is tall, the combined video starts tall.
-
-**v1.0.20** — 2026-10-20
-  - New: combine clips and photos into one video. Open your clips list and pick 'Combine clips and photos into one video', put the pieces in order, and save it as one MP4.
-  - Pick a transition between each piece: cut, crossfade, fade through black or white, dissolve, slide, wipe, circle, clock wipe, zoom, pixelate, blur or squeeze, and how long it lasts.
-  - Choose the video's shape (wide, tall, square or portrait) and size. Clips keep their own crop, text, stickers, shapes and sound, and photos can be added from a folder or dropped straight in.
-  - Clips now remember the video they came from. Opening or closing a video no longer clears your list, and you can export or change clips from different videos together.
-  - Each clip saves next to its own video unless you pick a folder.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
