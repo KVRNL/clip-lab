@@ -71,6 +71,11 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.28** — 2026-11-29
+  - Blur faces finds far more faces: small faces in the background, tilted heads, dark scenes and blocky low-quality video are now picked up much more reliably.
+  - Blur faces uses your graphics card when it's quicker, so it can look at the video in more detail and keep up while it plays.
+  - Faces are now looked for at the best detail your PC can manage, instead of one fixed size.
+
 **v1.0.27** — 2026-11-29
   - The time ruler now covers the whole video: click or drag anywhere on it to move through the video, and press + to zoom in for finer steps (the mouse wheel moves along it).
   - Blur faces no longer leaves a blur behind on the spot where someone was after they have gone, or puts one there before they show up.
@@ -98,11 +103,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Follow it: put a blur over a phone or anything that moves, press Follow and the blur stays on it as it moves. If it slips, drag it back and press Follow again.
   - Faces further back in a crowd are grouped into one blur, so the timeline stays tidy.
   - It all happens on your PC. Nothing is uploaded.
-
-**v1.0.23** — 2026-10-20
-  - Fixed: in a combined video, transitions were eating into the photos, so a photo set to 3 seconds didn't stay on screen for 3 seconds and the video came out shorter than expected.
-  - A photo's seconds are now how long it stays fully on screen, with the transitions added between photos: three 3-second photos with 1.5-second transitions make a 12-second video.
-  - A short photo no longer shortens the transitions next to it. Video clips still blend into each other as before, and the total length shown in the combine window matches the video you get.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
