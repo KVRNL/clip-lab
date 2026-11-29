@@ -71,6 +71,13 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.26** — 2026-11-29
+  - Blur faces is now one simple switch next to Crop, Size and Sound: Off, Blur or Pixelate. Switch it on and every face is blurred, wherever you are in the video, with nothing to set up.
+  - To keep one face clear (yours, for example), pause and click it on the video. Click again to blur it.
+  - Faces stay blurred when someone turns their head, looks down or is partly hidden, instead of dropping out for a moment.
+  - A saved clip always gets every face blurred from start to end, even parts you never played.
+  - The blur box (for phone screens and anything else) has a much simpler panel: Follow it, the look, and that is about it.
+
 **v1.0.25** — 2026-11-29
   - Fixed: Find faces and Follow now work on what is on screen. Before, they only looked through the first 10 seconds of the video unless Start and End had been set, so it seemed like nothing happened.
   - Follow is rebuilt: it stays on a phone while its screen keeps changing, grows and shrinks with it, carries on when something passes in front, and stops at a change of scene instead of drifting.
@@ -94,12 +101,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Preview your transitions: every transition in the combine window has a Preview button that plays the end of one piece running into the start of the next, so you can see exactly how it will look.
   - Picking a different transition shows its preview straight away. The preview follows the shape, fit and transition length you pick, and can play with or without sound.
   - The shape list in the combine window now says what each shape is for, just like Crop: 9:16 (TikTok, Shorts), 16:9 (YouTube), 1:1 (Square), 4:5 (Instagram).
-
-**v1.0.21** — 2026-10-20
-  - Combine whole videos from anywhere on your PC: in the combine window, 'Add videos or photos' picks any video files and photos, and you can drop them straight in too. Each video goes in from start to finish.
-  - Mix them freely with clips from your list, in any order, with a transition between each.
-  - New 'Combine videos and photos into one' button on the start screen, so you can make one without opening a video first.
-  - If the first video or photo is tall, the combined video starts tall.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
