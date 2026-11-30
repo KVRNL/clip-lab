@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.30** — 2026-11-29
+  - Fixed Blur faces stopping with "Already looking" after you jumped around the video or pressed play: it now waits a moment and carries on, so faces keep getting blurred.
+
 **v1.0.29** — 2026-11-29
   - Blur faces keeps up while the video plays: faces are blurred as they come up instead of a moment too late, especially on fast-moving video like body or action cameras.
   - Blur faces looks for faces right where the video is first while it plays, and fills in the finer details after.
@@ -94,13 +97,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Faces stay blurred when someone turns their head, looks down or is partly hidden, instead of dropping out for a moment.
   - A saved clip always gets every face blurred from start to end, even parts you never played.
   - The blur box (for phone screens and anything else) has a much simpler panel: Follow it, the look, and that is about it.
-
-**v1.0.25** — 2026-11-29
-  - Fixed: Find faces and Follow now work on what is on screen. Before, they only looked through the first 10 seconds of the video unless Start and End had been set, so it seemed like nothing happened.
-  - Follow is rebuilt: it stays on a phone while its screen keeps changing, grows and shrinks with it, carries on when something passes in front, and stops at a change of scene instead of drifting.
-  - A blur that follows something stays on it when you change Start or End afterwards.
-  - Clearer messages: it says where it looked and what it found, and what to do when it loses what it was following.
-  - Find faces now also starts on PCs that were missing a Windows part it needs.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
