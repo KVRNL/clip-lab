@@ -71,6 +71,11 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.29** — 2026-11-29
+  - Blur faces keeps up while the video plays: faces are blurred as they come up instead of a moment too late, especially on fast-moving video like body or action cameras.
+  - Blur faces looks for faces right where the video is first while it plays, and fills in the finer details after.
+  - Faster on most PCs: the video is read using your graphics chip when it can.
+
 **v1.0.28** — 2026-11-29
   - Blur faces finds far more faces: small faces in the background, tilted heads, dark scenes and blocky low-quality video are now picked up much more reliably.
   - Blur faces uses your graphics card when it's quicker, so it can look at the video in more detail and keep up while it plays.
@@ -96,13 +101,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - A blur that follows something stays on it when you change Start or End afterwards.
   - Clearer messages: it says where it looked and what it found, and what to do when it loses what it was following.
   - Find faces now also starts on PCs that were missing a Windows part it needs.
-
-**v1.0.24** — 2026-11-29
-  - New: blur faces and phone screens. Add a blur box from the timeline, or press Find faces to blur every face in the clip automatically.
-  - Each blur can be switched on or off, and can be a soft blur, big pixels or a black box, oval or square, at the strength you like.
-  - Follow it: put a blur over a phone or anything that moves, press Follow and the blur stays on it as it moves. If it slips, drag it back and press Follow again.
-  - Faces further back in a crowd are grouped into one blur, so the timeline stays tidy.
-  - It all happens on your PC. Nothing is uploaded.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
