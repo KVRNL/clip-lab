@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.32** — 2026-12-17
+  - If KVRNL removes a suspended account's or blocked PC's access to its apps, Clip Lab now shows a notice and uninstalls itself. Your clips, recordings and other files are never touched.
+
 **v1.0.31** — 2026-12-17
   - Clip Lab now talks to KVRNL's new servers for license checks, bug reports and usage info. Nothing changes for you.
   - Releasing your key on the website now reaches the app at its next regular license check (within 5 minutes) instead of instantly.
@@ -87,13 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Blur faces finds far more faces: small faces in the background, tilted heads, dark scenes and blocky low-quality video are now picked up much more reliably.
   - Blur faces uses your graphics card when it's quicker, so it can look at the video in more detail and keep up while it plays.
   - Faces are now looked for at the best detail your PC can manage, instead of one fixed size.
-
-**v1.0.27** — 2026-11-29
-  - The time ruler now covers the whole video: click or drag anywhere on it to move through the video, and press + to zoom in for finer steps (the mouse wheel moves along it).
-  - Blur faces no longer leaves a blur behind on the spot where someone was after they have gone, or puts one there before they show up.
-  - You can now drag a blur while the video plays: hold it over what you want hidden and it stays the way you moved it, on the video and in the saved clip.
-  - A blur on a face can be dragged too if it sits a little off. It keeps that position as the face moves, and one button puts the blurs you moved back.
-  - The bar under the video is thicker and easier to grab.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
