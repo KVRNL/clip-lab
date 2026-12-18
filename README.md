@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.31** — 2026-12-17
+  - Clip Lab now talks to KVRNL's new servers for license checks, bug reports and usage info. Nothing changes for you.
+  - Releasing your key on the website now reaches the app at its next regular license check (within 5 minutes) instead of instantly.
+
 **v1.0.30** — 2026-11-29
   - Fixed Blur faces stopping with "Already looking" after you jumped around the video or pressed play: it now waits a moment and carries on, so faces keep getting blurred.
 
@@ -90,13 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - You can now drag a blur while the video plays: hold it over what you want hidden and it stays the way you moved it, on the video and in the saved clip.
   - A blur on a face can be dragged too if it sits a little off. It keeps that position as the face moves, and one button puts the blurs you moved back.
   - The bar under the video is thicker and easier to grab.
-
-**v1.0.26** — 2026-11-29
-  - Blur faces is now one simple switch next to Crop, Size and Sound: Off, Blur or Pixelate. Switch it on and every face is blurred, wherever you are in the video, with nothing to set up.
-  - To keep one face clear (yours, for example), pause and click it on the video. Click again to blur it.
-  - Faces stay blurred when someone turns their head, looks down or is partly hidden, instead of dropping out for a moment.
-  - A saved clip always gets every face blurred from start to end, even parts you never played.
-  - The blur box (for phone screens and anything else) has a much simpler panel: Follow it, the look, and that is about it.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
