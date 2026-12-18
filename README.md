@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.33** — 2026-12-18
+  - The About page no longer lists the behind-the-scenes software details. They are still included when you copy diagnostics for support.
+  - Two rare error messages are now written in plain words.
+
 **v1.0.32** — 2026-12-17
   - If KVRNL removes a suspended account's or blocked PC's access to its apps, Clip Lab now shows a notice and uninstalls itself. Your clips, recordings and other files are never touched.
 
@@ -85,11 +89,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Blur faces keeps up while the video plays: faces are blurred as they come up instead of a moment too late, especially on fast-moving video like body or action cameras.
   - Blur faces looks for faces right where the video is first while it plays, and fills in the finer details after.
   - Faster on most PCs: the video is read using your graphics chip when it can.
-
-**v1.0.28** — 2026-11-29
-  - Blur faces finds far more faces: small faces in the background, tilted heads, dark scenes and blocky low-quality video are now picked up much more reliably.
-  - Blur faces uses your graphics card when it's quicker, so it can look at the video in more detail and keep up while it plays.
-  - Faces are now looked for at the best detail your PC can manage, instead of one fixed size.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
