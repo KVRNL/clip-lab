@@ -71,6 +71,11 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.34** — 2026-12-18
+  - A new look. Clip Lab now shares one design with every KVRNL app: new colours, type and icons, and a tidier settings window. Everything works the way it did.
+  - Settings have clearer names, and the help form asks for a short summary and what happened, with the option to include a picture of the app.
+  - When something goes wrong, the message now says what happened in plain words.
+
 **v1.0.33** — 2026-12-18
   - The About page no longer lists the behind-the-scenes software details. They are still included when you copy diagnostics for support.
   - Two rare error messages are now written in plain words.
@@ -84,11 +89,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 **v1.0.30** — 2026-11-29
   - Fixed Blur faces stopping with "Already looking" after you jumped around the video or pressed play: it now waits a moment and carries on, so faces keep getting blurred.
-
-**v1.0.29** — 2026-11-29
-  - Blur faces keeps up while the video plays: faces are blurred as they come up instead of a moment too late, especially on fast-moving video like body or action cameras.
-  - Blur faces looks for faces right where the video is first while it plays, and fills in the finer details after.
-  - Faster on most PCs: the video is read using your graphics chip when it can.
 
 Full history → **[kvrnl.io/changelog/clip-lab](https://kvrnl.io/changelog/clip-lab/)**
 
